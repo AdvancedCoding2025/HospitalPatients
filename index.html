@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hospital Patient Records</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Hospital Patient Records</h1>
+  
+  <form id="patientForm">
+    <input type="text" id="patientName" placeholder="Name" required>
+    <input type="number" id="patientAge" placeholder="Age" required>
+    <input type="text" id="patientDisease" placeholder="Disease" required>
+    <button type="submit">Add/Update Patient</button>
+  </form>
+  
+  <div class="search-container">
+    <input type="text" id="searchBox" placeholder="Search by Name">
+    <div class="button-group">
+      <button onclick="searchPatient()">Search</button>
+      <button onclick="showAllPatients()" class="secondary-btn">Show All</button>
+      <button onclick="clearAllData()" class="danger-btn">Clear All Data</button>
+    </div>
+  </div>
+  
+  <div id="message"></div>
+  <div class="stats">
+    <span id="patientCount">Total Patients: 0</span>
+  </div>
+  <ul id="patientList"></ul>
+  
+  <script src="script.js"></script>
+</body>
+</html>
